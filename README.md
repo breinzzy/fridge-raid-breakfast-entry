@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/breinzzy/fridge-raid-breakfast-entry/rank.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
 [![reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/breinzzy/fridge-raid-breakfast-entry/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
 
-The Golden Fridge-Raid Stack — a 10-minute, high-protein student breakfast from a basic fridge: a crisp-edged oat-and-egg fritter on garlic toast, topped with cool chilli yogurt. ~41g protein per serving, one pan, one hob. `main.ts` writes the full recipe to `/output/entry.txt` (991 characters, inside the 1–1000 gate).
+The Dorm-Room Pepper Pan — a 10-minute, high-protein student breakfast from a basic fridge: eggs poached in a garlicky spinach-and-pepper bed, finished with cool chilli yogurt and toast soldiers for dipping. ~44g protein per serving, one pan, one hob. `main.ts` writes the full recipe to `/output/entry.txt` (974 characters, inside the 1–1000 gate).
 
 ## Run it
 
